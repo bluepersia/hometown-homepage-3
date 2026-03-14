@@ -14,4 +14,9 @@
   list-style: none;
   display: flex;
   justify-content: space-between;
+  column-gap: 2em;
+}
+
+.activities__item {
+  flex-basis: 33%;
 }
