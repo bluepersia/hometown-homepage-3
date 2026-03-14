@@ -1,0 +1,20 @@
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  --color-red: #e63946;
+  --color-light: #f1faee;
+  --color-aqua: #a8dadc;
+  --color-light-blue: #457b9d;
+  --color-dark-blue: #1d3557;
+}
+
+img {
+  display: block;
+}
