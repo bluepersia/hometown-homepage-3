@@ -1,0 +1,22 @@
+.activities {
+  background-color: var(--color-light);
+  text-align: center;
+  padding: 2.4em 2.125em;
+}
+
+.activities__title {
+  font-size: 1.5rem;
+  margin-bottom: 2.25em;
+  color: var(--color-dark-blue);
+}
+
+.activities__list {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  column-gap: 2em;
+}
+
+.activities__item {
+  flex-basis: 33%;
+}
