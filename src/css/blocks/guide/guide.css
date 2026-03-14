@@ -1,0 +1,41 @@
+.guide__layout {
+  padding: 3.1em 0;
+}
+
+.guide__content {
+  color: var(--color-dark-blue);
+  text-align: center;
+  background-color: var(--color-aqua);
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+  column-gap: 0.6em;
+  max-width: 25rem;
+  margin: 0 auto;
+  border-radius: 0.625em;
+  padding: 1.43em 0.81em;
+}
+
+.guide__image {
+  border-radius: 0.625em;
+}
+
+.guide__image,
+.guide__info {
+  width: 100%;
+  flex-basis: 50%;
+}
+
+.guide__title {
+  font-size: 1.5rem;
+  margin-bottom: 0.58em;
+}
+
+.guide__description {
+  font-style: italic;
+  margin-bottom: 1.625em;
+}
+
+.guide__name {
+  font-weight: 700;
+}
